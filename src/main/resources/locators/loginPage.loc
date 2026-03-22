@@ -1,0 +1,4 @@
+bookcart_website.loginPage.title = //*[@class="brand-title"]//span[2]
+bookcart_website.loginPage.userName = //*[@formcontrolname="username"]
+bookcart_website.loginPage.password = //*[@formcontrolname="password"]
+bookcart_website.loginPage.loginBtn = //button//span[text()="Login"]
